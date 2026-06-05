@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <div class="logo">HRMS</div>
+
+        <ul>
+          <li>
+            <a href="dashboard.html">Dashboard</a>
+          </li>
+
+          <li id="employeesMenu">
+            <a href="employees.html">Employees</a>
+          </li>
+
+          <li>
+            <a href="attendance.html">Attendance</a>
+          </li>
+
+          <li>
+            <a href="leave-management.html">Leaves</a>
+          </li>
+
+          <li>
+            <a href="profile.html">Profile</a>
+          </li>
+
+          <li id="reportsMenu">
+            <a href="reports.html">Reports</a>
+          </li>
+        </ul>
+
+        <button class="btn btn-danger logout-btn" onclick="logout()">
+          Logout
+        </button>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <h2>Dashboard</h2>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <h3>Total Employees</h3>
+            <p id="totalEmployees">0</p>
+          </div>
+
+          <div class="card">
+            <h3>Active Employees</h3>
+            <p id="activeEmployees">0</p>
+          </div>
+
+          <div class="card">
+            <h3>Present Today</h3>
+            <p id="presentToday">0</p>
+          </div>
+
+          <div class="card">
+            <h3>Pending Leaves</h3>
+            <p id="pendingLeaves">0</p>
+          </div>
+
+          <div class="card">
+            <h3>Approved Leaves</h3>
+            <p id="approvedLeaves">0</p>
+          </div>
+        </div>
+
+        <div class="chart-section">
+          <div class="chart-card">
+            <h3>Employees By Department</h3>
+            <canvas id="departmentChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-section">
+          <div class="chart-card">
+            <h3>Leave Statistics</h3>
+            <canvas id="leaveChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="api.js"></script>
+    <script src="auth.js"></script>
+    <script src="role.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

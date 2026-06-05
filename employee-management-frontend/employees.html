@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Employees</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <div class="logo">HRMS</div>
+
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+
+          <li id="employeesMenu">
+            <a href="employees.html"> Employees </a>
+          </li>
+          <li><a href="attendance.html">Attendance</a></li>
+
+          <li><a href="leave-management.html">Leaves</a></li>
+
+          <li><a href="profile.html">Profile</a></li>
+
+          <li id="reportsMenu">
+            <a href="reports.html"> Reports </a>
+          </li>
+        </ul>
+
+        <button class="btn btn-danger logout-btn" onclick="logout()">
+          Logout
+        </button>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <h2 class="page-title">Employee Management</h2>
+        </div>
+
+        <input
+          type="text"
+          id="search"
+          class="search-box"
+          placeholder="Search Employee"
+        />
+
+        <button class="btn btn-success" onclick="goToAddEmployee()">
+          Add Employee
+        </button>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+
+                <th>Code</th>
+
+                <th>Name</th>
+
+                <th>Email</th>
+
+                <th>Department</th>
+
+                <th>Designation</th>
+
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody id="employeeTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script src="api.js"></script>
+    <script src="auth.js"></script>
+    <script src="employee.js"></script>
+    <script src="role.js"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+POST   /api/auth/login
+
+GET    /api/dashboard
+
+GET    /api/employees
+GET    /api/employees/{id}
+GET    /api/employees/email/{email}
+
+POST   /api/employees
+PUT    /api/employees/{id}
+DELETE /api/employees/{id}
+
+POST   /api/attendance/checkin/{employeeId}
+PUT    /api/attendance/checkout/{attendanceId}
+GET    /api/attendance/{employeeId}
+
+POST   /api/leaves/{employeeId}
+GET    /api/leaves
+PUT    /api/leaves/approve/{leaveId}
+PUT    /api/leaves/reject/{leaveId}
+
+GET    /api/audit
